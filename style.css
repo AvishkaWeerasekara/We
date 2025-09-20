@@ -1,0 +1,166 @@
+        body{
+            color:rgb(30, 83, 30);
+        }
+        .logo {
+            
+            font-size:30px;
+            color:rgb(38, 112, 38);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #ddd2d2;
+            padding:5px 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            font-weight:bold;           
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            font-size: 18px;        
+        }  
+        
+        .image{
+            width: 100%;
+            height:auto;
+            display:block;
+            margin:0;
+            object-fit:cover;
+        }
+        .intro-text{
+            text-align: center;
+            margin: auto;
+            font-size: 20px;
+            color:rgb(30, 83, 30);
+            max-width: 400px;           
+        }
+        .why-choose{
+            text-align: center;
+            margin:auto;
+            font-size:20px;
+            background-color: #ddd2d2;
+            padding: 50px;
+
+        }
+        .product-card {
+          width: 370px;
+          background: #f8f6f1;
+          border-radius: 8px;
+          overflow: hidden;
+          font-family: 'Segoe UI', Arial, sans-serif;
+          margin: 20px 0;
+          display: flex;
+          flex-direction: column;
+          min-height: 480px;
+        }
+                    
+        .product-image {
+          width: 100%;
+          height: 260px;
+          object-fit: cover;
+          display: block;
+        }
+
+        .product-info {    
+            padding: 20px 18px 18px 18px;   
+        }
+                 
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .product-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #3d4c2a;
+            line-height: 1.1;
+        }
+        .product-price {
+            font-size: 1.1em;
+            color: #3d4c2a;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .product-desc {
+            color: #888;         
+            margin: 10px 0 16px 0;
+        }
+        .add-to-cart {
+            width: 100%;
+            background: #395b34;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            font-size:15PX;
+            cursor: pointer;
+            font-weight: 500;           
+        }
+            
+                
+        .add-to-cart:hover {
+            background: #27401f;
+        }        
+        
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .view-menu{
+            text-align:center;
+            margin: 20px;
+        }
+        
+        button{
+            font-size: 15px;
+            background-color: #f9faf9;
+            padding:10px 30px;
+            border-radius:6px;
+            color:#395b34;
+            border-color:#395b34;
+            border-width: 1px;
+        }
+        button:hover{
+            background-color: #395b34;
+            color:white;
+        }
+        .footer{
+            background-color: #395b34;
+            color:white;
+            padding:10px;
+            border-radius:10px;
+            
+        }
+        .footer-1 {
+            text-align:center;
+        }
+        .footer-1 p{
+            font-size:19px;
+        }
+        .footer-1 button:hover{
+            background-color:#888 ;
+        }
+        .footer p{
+            font-size: 17px;
+        }
+        .footer a{
+            text-decoration: none;
+            color:white;
+        }
+        footer{
+            text-align: center;
+        }
+        
