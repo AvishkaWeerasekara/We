@@ -3,21 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact - Sweet Bakery</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav class="navbar">
         <div class="logo">
-        <h1>Sweet Bakery</h1>
+            <h1>Sweet Bakery</h1>
         </div>
 
         <ul class="nav-links">
-            <li><a href="Home.html" >Home</a></li>
+            <li><a href="Home.php">Home</a></li>
             <li><a href="Menu.html">Menu</a></li>
             <li><a href="About.html">About</a></li>
-            <li><a href="Contact.html">Contact</a></li>                  
+            <li><a href="Contact.html">Contact</a></li>
         </ul>            
-     </nav>
+    </nav>
+
+    <div class="Contact-intro">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you! Whether you have questions about our products, want to place a special order, or just want to say hello.</p>
+    </div>
+    
+    <div class="contact-list">
+        <div class="contact">
+            <h3>Visit Us</h3>
+            <p>123 Baker Street<br>Colombo District<br>Sri Lanka</p>
+        </div>
+        
+        <div class="contact">
+            <h3>Call Us</h3>
+            <p>Phone: +94 77 123 4567<br>Toll Free: 1800-123-4567</p>
+        </div>
+        <div class="contact">
+            <h3>Email Us</h3>
+            <p>info@sweetbakery.com<br>orders@sweetbakery.com</p>
+        </div>
+        <div class="contact">
+            <h3>Hours</h3>
+            <p>Mon-Sat: 7:00 AM - 8:00 PM<br>Sunday: 8:00 AM - 6:00 PM</p>
+        </div>       
+    </div>
+
+    <div class="Special_Services">
+        <h2>Special Services</h2>
+        <ul>
+            <li>Custom Cake Design</li>
+            <li>Corporate Catering</li>
+            <li>Wedding Packages</li>
+            <li>Bulk Orders</li>
+            <li>Baking Classes</li>
+        </ul>
+    </div>
+
+    <div class="from">
+        <h2>Send Us a Message</h2>
+        <form action="sendMsg.php" method="post">
+            <label for="name">Full Name*</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+            
+            <label for="email">Email Address*</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(+94) XXXXXXXXXX">
+
+            <label for="subject">Subject*</label>
+            <select id="subject" name="subject" required>
+                <option value="" disabled selected>--Select a subject--</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Place an Order">Place an Order</option>
+                <option value="Catering Request">Catering Request</option>
+                <option value="Custom Cake Order">Custom Cake Order</option>
+                <option value="Wholesale Inquiry">Wholesale Inquiry</option>
+                <option value="Baking Classes">Baking Classes</option>
+                <option value="Feedback">Feedback</option>
+            </select>
+
+            <label for="message">Message*</label>
+            <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+            <div class="b-submit">
+                <button type="submit" class="add-to-cart">Send Message</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="footer">
+        <h2>Sweet Bakery</h2>
+        <p>Crafting fresh, artisanal baked goods daily with the finest ingredients and traditional techniques.</p>
+        <h2>Contact Info</h2>
+        <p>123 Baker Street<br>Colombo District<br>Sri Lanka</p>
+        <p>+94 77 123 4567</p>
+        <p>info@sweetbakery.com</p>
+        <h2>Quick Links</h2>
+        <p><a href="Home.php">Home</a> • <a href="Menu.html">Menu</a> • <a href="About.html">About</a> • <a href="Contact.html">Contact</a></p>
+    </div>
 </body>
 </html>
