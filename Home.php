@@ -17,10 +17,11 @@
             <h1>Sweet Bakery</h1>
         </div>
         <ul class="nav-links">
-            <li><a href="Home.html">Home</a></li>
+            <li><a href="Home.php">Home</a></li>
             <li><a href="Menu.html">Menu</a></li>
             <li><a href="About.html">About</a></li>
             <li><a href="Contact.html">Contact</a></li>
+            <li><a href="Cart.php">Cart</a></li>
         </ul>
     </nav>
 
@@ -102,16 +103,17 @@
 
         while ($row = $result->fetch_assoc()) {
             // print_r($row);
-
+        
+            //TODO: ADD SESSION FOR USER ID
             echo "<div class='product-card'>
-            <img class='product-image' src='". $row['image_url'] ."' alt='Red Velvet Cake'>
+            <img class='product-image' src='" . $row['image_url'] . "' alt='Red Velvet Cake'>
             <div class='product-info'>
                 <div class='product-header'>
-                    <span class='product-title'>". $row['product_name'] ."</span>
-                    <span class='product-price'> ". $row['price'] ."LKR </span>
+                    <span class='product-title'>" . $row['product_name'] . "</span>
+                    <span class='product-price'> " . $row['price'] . "LKR </span>
                 </div>
-                <p class='product-desc'>". $row['description'] ."</p>
-                <button class='add-to-cart'>Add to Cart</button>
+                <p class='product-desc'>" . $row['description'] . "</p>
+                <a href='cart.php?productId=" . $row['product_id'] . "&userId=1&new=new'><button class='add-to-cart'>Add to Cart</button></a>
             </div>
         </div>";
 
@@ -133,7 +135,7 @@
                 <button class="add-to-cart">Add to Cart</button>
             </div>
         </div> -->
-        
+
     </div>
 
     <div class="footer">
@@ -144,8 +146,8 @@
         <p>+94 77 123 4567</p>
         <p>info@sweetbakery.com</p>
         <h2>Quick Links</h2>
-        <p><a href="Home.html">Home</a> • <a href="Menu.html">Menu</a> • <a href="About.html">About</a> • <a
-                href="Contact.html">Contact</a></p>
+        <p><a href="Home.php">Home</a> • <a href="Menu.html">Menu</a> • <a href="About.html">About</a> • <a
+                href="Contact.html">Contact</a> • <a href="Cart.php">Cart</a></p>
     </div>
 
     <script>
